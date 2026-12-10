@@ -182,3 +182,48 @@ html[lang="zh-TW"] .chinese-layout .hero-intro h1,html[lang="zh-TW"] .chinese-la
 @media(max-width:900px){.hero-photo-stage{right:4%!important;width:59%!important}.hero-brush-strokes{left:-30%!important;width:154%!important}}
 @media(max-width:760px){.hero-photo-stage{top:20%!important;right:-1%!important;left:auto!important;width:82%!important;height:79%!important}.hero-brush-strokes{top:8%!important;left:-29%!important;width:154%!important;height:84%!important}}
 @media(max-width:440px){.hero-photo-stage{top:20%!important;right:-7%!important;width:96%!important;height:80%!important}.hero-brush-strokes{left:-19%!important;width:140%!important}.video-cover-copy{padding:13px;width:65%}.video-cover-copy strong{font-size:16px}.video-cover-play{padding:8px;font-size:9px}.video-cover-portrait{left:30%}}
+/* Video Editing Portfolio - Portrait Layout */
+
+.work-card[data-category="video-editing"] .work-media {
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  position: relative;
+  background: #111;
+}
+
+.work-card[data-category="video-editing"] .work-visual-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.work-card[data-category="video-editing"] .work-media img,
+.work-card[data-category="video-editing"] .work-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+#work-grid:has(> .work-card[data-category="video-editing"]) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 767px) {
+  #work-grid:has(> .work-card[data-category="video-editing"]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  #work-grid:has(> .work-card[data-category="video-editing"]) {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
