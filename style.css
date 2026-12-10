@@ -185,7 +185,7 @@ html[lang="zh-TW"] .chinese-layout .hero-intro h1,html[lang="zh-TW"] .chinese-la
 /* Video Editing Portfolio - Portrait Layout */
 
 .work-card[data-category="video-editing"] .work-media {
-  aspect-ratio: 9 / 16;
+  aspect-ratio: 9 / 16 !important;
   width: 100%;
   height: auto;
   overflow: hidden;
