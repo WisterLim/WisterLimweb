@@ -114,5 +114,76 @@ function initMobileHeroAutoplay(){
  start();
 }
 async function init(){try{const [s,p,t]=await Promise.all(['site','projects','testimonials'].map(n=>fetch('/data/'+n+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(n+' failed');return r.json()})));state.site=s;state.projects=p;state.testimonials=t;renderHero();initMobileHeroAutoplay();applyLanguage();}catch(err){console.error('Could not load site content',err);const c=$('#work-grid');if(c)c.innerHTML='<p>Site data could not be loaded. Preview through a local server instead of opening the HTML file directly.</p>'}text('#year',new Date().getFullYear());initTallyPopup();$('#lang-toggle')?.addEventListener('change',e=>{state.lang=e.target.value;localStorage.setItem('wister-lang',state.lang);applyLanguage()});$('#menu-toggle')?.addEventListener('click',()=>{const nav=$('.nav');nav?.classList.toggle('open');$('#menu-toggle').setAttribute('aria-expanded',String(nav?.classList.contains('open')))});$$('.nav a').forEach(a=>a.addEventListener('click',()=>$('.nav')?.classList.remove('open')));$$('.filter').forEach(b=>b.addEventListener('click',()=>{state.filter=b.dataset.filter;$$('.filter').forEach(e=>e.classList.toggle('active',e===b));renderProjects()}));observeReveal()}
+/* Video Editing Portfolio - Sound Control */
+document.addEventListener('click', async (e) => {
+  const button = e.target.closest('.portfolio-sound');
+  if (!button) return;
+
+  e.preventDefault();
+  e.stopPropagation();
+
+  const frame = button.closest('.work-media');
+  const video = frame.querySelector('video');
+  if (!video) return;
+
+  document.querySelectorAll('.work-media video').forEach(v => {
+    if (v !== video) v.muted = true;
+  });
+
+  video.muted = !video.muted;
+
+  try {
+    await video.play();
+    frame.classList.add('playing');
+  } catch {
+    video.muted = true;
+  }
+
+  button.textContent = video.muted ? '🔇' : '🔊';
+  button.setAttribute('aria-pressed', String(!video.muted));
+});
+
+const soundObserver = new MutationObserver(() => {
+  document.querySelectorAll(
+    '.work-card[data-category="video-editing"] .work-media'
+  ).forEach(frame => {
+    if (frame.querySelector('.portfolio-sound')) return;
+
+    const video = frame.querySelector('video');
+    if (!video) return;
+
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'portfolio-sound';
+    button.textContent = '🔇';
+    button.setAttribute('aria-label', 'Toggle video sound');
+    button.setAttribute('aria-pressed', 'false');
+    frame.appendChild(button);
+
+    video.addEventListener('volumechange', () => {
+      button.textContent = video.muted ? '🔇' : '🔊';
+      button.setAttribute('aria-pressed', String(!video.muted));
+    });
+
+    video.addEventListener('pause', () => {
+      video.muted = true;
+    });
+
+    frame.addEventListener('pointerleave', () => {
+      if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+        video.muted = true;
+      }
+    });
+  });
+});
+
+const portfolioGrid = document.querySelector('#work-grid');
+if (portfolioGrid) {
+  soundObserver.observe(portfolioGrid, {
+    childList: true,
+    subtree: true
+  });
+}
+
 init();
 })();
