@@ -281,11 +281,15 @@ function bindCarouselPortfolios() {
         return;
       }
 
-      if (paused || document.hidden) return;
+if (paused || document.hidden) return;
 
-      active = (active + 1) % slides.length;
-      update();
-    }, 1000);
+const next = (active + 1) % slides.length;
+
+if (!slides[next].complete || !slides[next].naturalWidth) return;
+
+active = next;
+update();
+}, 3000);
 
     carouselTimers.set(stage, timer);
   });
