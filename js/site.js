@@ -1,6 +1,73 @@
 (()=>{'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const copy={en:{seo:"SEO",carousels:"Carousels",videoEditing:"Video editing",upcomingLabel:"NEXT COLLECTION",soonTitle:"More work is on the way.",soonDesc:"This section is ready for new work. A detailed case study will appear when the project is ready.",service1Desc:"Responsive websites for coaches, property businesses, agencies, service providers and personal brands.",service4:"Lead Capture & CRM",service4Desc:"Forms, enquiries, lead labels and organized customer records so follow-up is easier.",service5:"Automation & Follow-up",service5Desc:"GoHighLevel and ManyChat workflows, lead alerts, email and SMS follow-up journeys.",service6:"Social Media Carousels",service6Desc:"Educational and promotional graphics, before-and-after stories and branded content.",service7:"Video Editing & Motion",service7Desc:"Short-form reels, talking-head edits, captions, hooks and subtle motion graphics.",service8:"SEO & Website Essentials",service8Desc:"Basic on-page SEO, page metadata, responsive checks and site structure.",service2:"E-commerce & Online Stores",service2Desc:"WooCommerce and Shopify stores for apparel, retail and product-based businesses.",service3:"Landing Pages & Funnels",service3Desc:"Focused pages for campaigns, bookings, enquiries and clear customer journeys.",navWork:'Work',navServices:'Services',navAbout:'About',navFeedback:'Feedback',navContact:"Let's talk ↗",exploreWork:'Explore my work ↗',startProject:'Start a project ↗',basedIn:'BASED IN MALAYSIA · WORKING WORLDWIDE',heroCaption:'A little glimpse of the person behind the work.',workTitle:"Selected work",workIntro:'Thoughtful digital work. Explore each project — hover to see it in motion.',all:'All projects',websites:'Websites',automation:'Automation',servicesTitle:'What I do<span class="accent">.</span>',servicesIntro:'Good design should do more than look good. The details behind the experience matter too.',service1:'Web Design & Development',service1Desc:'Modern, responsive websites built with clarity, usability and personality in mind.',service2:'Landing Pages & Funnels',service2Desc:'Focused pages and journeys that make it easier for visitors to take the next step.',service3:'Lead Capture & Automation',service3Desc:'Practical systems for enquiries, organized leads and timely follow-up.',aboutTitle:'Beyond the screen<span class="accent">.</span>',hello:"HELLO, I'M WISTER",myFocus:'MY FOCUS',focusValue:'Design · Development · Automation',workingStyle:'WORKING STYLE',styleValue:'Independent · Detail-oriented · Collaborative',workTogether:"Have a project in mind? Let's talk ↗",feedbackTitle:'Words from clients<span class="accent">.</span>',feedbackIntro:"Genuine feedback from people I've worked with.",contactTitle:'Have something in mind? <em>Let’s make it happen.</em>',contactIntro:"Tell me a little about your project. I’d love to hear what you're building.",preferDirect:'PREFER A DIRECT MESSAGE?',socialNote:'You can also find me on these channels.',footerTag:'Design with intention. Build with purpose.',backWork:'← Back to all work',overview:'OVERVIEW',projectOverviewTitle:'The project',myRole:'MY ROLE',visitSite:'Visit website ↗',discussProject:'Have a similar project? Get in touch ↗',hoverPreview:'HOVER TO PLAY VIDEO',tapPreview:'Tap to preview',stopPreview:'Close preview',viewProject:'VIEW PROJECT ↗',photoHover:'HOVER TO EXPLORE',photoTap:'TAP TO PLAY / PAUSE',formHeading:"Let’s turn your idea into something real.",formText:"Planning a website, online store or automation? Tell me what you have in mind on Facebook and we can explore the next step.",formNote:"The enquiry form is coming soon. Facebook messages are open.",whatsapp:"Explore your idea with me ↗",noPreview:'VIEW PROJECT ↗',feedbackLabel:'CLIENT FEEDBACK'},zh:{seo:"SEO",carousels:"轮播图设计",videoEditing:"视频剪辑",upcomingLabel:"即将更新",soonTitle:"更多作品即将上线。",soonDesc:"这个分类的页面已经准备好，相关案例完成整理后会在这里展示。",service1Desc:"为教练、地产、服务行业、企业和个人品牌制作响应式网站。",service4:"潜在客户收集与 CRM",service4Desc:"咨询表单、线索标签和客户资料整理，让后续跟进更有效率。",service5:"自动化与后续跟进",service5Desc:"利用 GoHighLevel、ManyChat 配置通知、邮件、短信和私信跟进流程。",service6:"社交媒体轮播图",service6Desc:"教育型、推广型、Before / After 和品牌内容的排版设计。",service7:"视频剪辑与动态设计",service7Desc:"短视频、口播剪辑、字幕、开场 Hook 和轻量动态视觉。",service8:"SEO 与网站基础优化",service8Desc:"基础站内 SEO、页面 Meta 信息、手机适配与网站结构整理。",service2:"电商网站与线上商店",service2Desc:"使用 WooCommerce 和 Shopify 设计服饰、零售和产品类电商网站。",service3:"落地页与营销漏斗",service3Desc:"为推广、预约、客户咨询和用户转化设计清晰的页面路径。",navWork:'作品',navServices:'服务',navAbout:'关于我',navFeedback:'客户评价',navContact:'联系我 ↗',exploreWork:'查看我的作品 ↗',startProject:'讨论项目 ↗',basedIn:'来自马来西亚 · 与全球客户合作',heroCaption:'认识作品背后的我。',workTitle:"精选作品",workIntro:'设计不只有画面，也有体验。鼠标移入或点击预览，看看作品如何运作。',all:'全部项目',websites:'网站设计',automation:'自动化',servicesTitle:'我所做的<span class="accent">.</span>',servicesIntro:'好的设计不应该只停留在外观，访客体验和后续流程同样重要。',service1:'网页设计与开发',service1Desc:'兼顾品牌个性、清晰结构和手机体验的现代网站。',service2:'落地页与营销漏斗',service2Desc:'通过聚焦的页面与用户路径，帮助访客更容易采取下一步行动。',service3:'潜在客户收集与自动化',service3Desc:'从咨询表单、客户资料整理，到后续跟进的实用流程。',aboutTitle:'屏幕之外的我<span class="accent">.</span>',hello:'你好，我是 WISTER',myFocus:'我的专长',focusValue:'设计 · 开发 · 自动化',workingStyle:'工作方式',styleValue:'独立负责 · 注重细节 · 重视沟通',workTogether:'有项目想法？欢迎联系 ↗',feedbackTitle:'来自客户的反馈<span class="accent">.</span>',feedbackIntro:'真实合作中收到的客户反馈。',contactTitle:'有新的想法？<em>一起实现它。</em>',contactIntro:'简单告诉我你的项目方向，我很乐意了解你的需求。',preferDirect:'想直接联系我？',socialNote:'也可以通过这些平台找到我。',footerTag:'用心设计，以目标为导向。',backWork:'← 返回全部作品',overview:'项目简介',projectOverviewTitle:'关于这个项目',myRole:'我的工作',visitSite:'查看网站 ↗',discussProject:'有类似项目？欢迎联系 ↗',hoverPreview:'鼠标悬停播放视频',tapPreview:'点击预览视频',stopPreview:'关闭预览',viewProject:'查看项目 ↗',photoHover:'鼠标移入查看照片',photoTap:'点击播放 / 暂停',formHeading:"把你的想法，做成真正好用的作品。",formText:"无论是网站、电商商店还是自动化流程，都欢迎先到 Facebook 分享你的想法，我们再一起看看怎么实现。",formNote:"咨询表单即将开放 · 目前可通过 Facebook 私讯",whatsapp:"聊聊你的想法能怎么实现 ↗",noPreview:'查看项目 ↗',feedbackLabel:'客户反馈'},zh_tw:{seo:"SEO",carousels:"輪播圖設計",videoEditing:"視頻剪輯",upcomingLabel:"即將更新",soonTitle:"更多作品即將上線。",soonDesc:"這個分類的頁面已經準備好，相關案例完成整理後會在這裡展示。",service1Desc:"為教練、地產、服務行業、企業和個人品牌製作響應式網站。",service4:"潛在客戶收集與 CRM",service4Desc:"諮詢表單、線索標籤和客戶資料整理，讓後續跟進更有效率。",service5:"自動化與後續跟進",service5Desc:"利用 GoHighLevel、ManyChat 配置通知、郵件、短信和私信跟進流程。",service6:"社交媒體輪播圖",service6Desc:"教育型、推廣型、Before / After 和品牌內容的排版設計。",service7:"視頻剪輯與動態設計",service7Desc:"短視頻、口播剪輯、字幕、開場 Hook 和輕量動態視覺。",service8:"SEO 與網站基礎優化",service8Desc:"基礎站內 SEO、頁面 Meta 信息、手機適配與網站結構整理。",service2:"電商網站與線上商店",service2Desc:"使用 WooCommerce 和 Shopify 設計服飾、零售和產品類電商網站。",service3:"落地頁與營銷漏斗",service3Desc:"為推廣、預約、客戶諮詢和用戶轉化設計清晰的頁面路徑。",navWork:'作品',navServices:'服務',navAbout:'關於我',navFeedback:'客戶評價',navContact:'聯繫我 ↗',exploreWork:'查看我的作品 ↗',startProject:'討論項目 ↗',basedIn:'來自馬來西亞 · 與全球客戶合作',heroCaption:'認識作品背後的我。',workTitle:"精選作品",workIntro:'設計不只有畫面，也有體驗。鼠標移入或點擊預覽，看看作品如何運作。',all:'全部項目',websites:'網站設計',automation:'自動化',servicesTitle:'我所做的<span class="accent">.</span>',servicesIntro:'好的設計不應該只停留在外觀，訪客體驗和後續流程同樣重要。',service1:'網頁設計與開發',service1Desc:'兼顧品牌個性、清晰結構和手機體驗的現代網站。',service2:'落地頁與營銷漏斗',service2Desc:'通過聚焦的頁面與用戶路徑，幫助訪客更容易採取下一步行動。',service3:'潛在客戶收集與自動化',service3Desc:'從諮詢表單、客戶資料整理，到後續跟進的實用流程。',aboutTitle:'屏幕之外的我<span class="accent">.</span>',hello:'你好，我是 WISTER',myFocus:'我的專長',focusValue:'設計 · 開發 · 自動化',workingStyle:'工作方式',styleValue:'獨立負責 · 注重細節 · 重視溝通',workTogether:'有項目想法？歡迎聯繫 ↗',feedbackTitle:'來自客戶的反饋<span class="accent">.</span>',feedbackIntro:'真實合作中收到的客戶反饋。',contactTitle:'有新的想法？<em>一起實現它。</em>',contactIntro:'簡單告訴我你的項目方向，我很樂意瞭解你的需求。',preferDirect:'想直接聯繫我？',socialNote:'也可以通過這些平臺找到我。',footerTag:'用心設計，以目標為導向。',backWork:'← 返回全部作品',overview:'項目簡介',projectOverviewTitle:'關於這個項目',myRole:'我的工作',visitSite:'查看網站 ↗',discussProject:'有類似項目？歡迎聯繫 ↗',hoverPreview:'鼠標懸停播放視頻',tapPreview:'點擊預覽視頻',stopPreview:'關閉預覽',viewProject:'查看項目 ↗',photoHover:'鼠標移入查看照片',photoTap:'點擊播放 / 暫停',formHeading:"把你的想法，做成真正好用的作品。",formText:"無論是網站、電商商店還是自動化流程，都歡迎先到 Facebook 分享你的想法，我們再一起看看怎麼實現。",formNote:"諮詢表單即將開放 · 目前可透過 Facebook 私訊",whatsapp:"聊聊你的想法能怎麼實現 ↗",noPreview:'查看項目 ↗',feedbackLabel:'客戶反饋'}};
+
+/* FAQ Translations - AEO */
+Object.assign(copy.en, {
+  faqLabel: "GOOD TO KNOW",
+  faqTitle: "Frequently asked questions.",
+  faqIntro: "Everything you might want to know before we work together.",
+  faqQ1: "What services do you offer?",
+  faqA1: "I provide website design and development, eCommerce websites, landing pages, sales funnels, CRM integration, business automation, social media carousel design, video editing and technical SEO.",
+  faqQ2: "How much does a website cost?",
+  faqA2: "Website pricing depends on the project scope, number of pages, functionality and integration requirements. I provide customized quotations based on your business goals and budget.",
+  faqQ3: "How long does it take to build a website?",
+  faqA3: "Most standard website projects take approximately 3–4 weeks once the required content and materials are ready. More complex projects may require additional time.",
+  faqQ4: "Do you work with international clients?",
+  faqA4: "Yes. I am based in Malaysia and work remotely with clients worldwide. I can communicate in English, Chinese and Malay.",
+  faqQ5: "Which platforms do you work with?",
+  faqA5: "I work with WordPress, WooCommerce, Shopify, Framer, Squarespace, GoHighLevel and ManyChat, as well as custom web development solutions. The platform is selected according to your business requirements.",
+  faqQ6: "Can you automate my business processes?",
+  faqA6: "Yes. I help businesses streamline lead capture, CRM management, customer follow-ups, appointment bookings and repetitive workflows through automation and system integrations.",
+  faqQ7: "Do you provide ongoing website maintenance?",
+  faqA7: "Yes. Optional website maintenance and ongoing technical support are available, depending on your website, system requirements and preferred support arrangement.",
+  faqQ8: "Do you offer SEO services?",
+  faqA8: "Yes. I provide on-page SEO, technical SEO, metadata optimization, website performance improvements and content structuring to support search visibility and AI-powered search discovery."
+});
+
+Object.assign(copy.zh, {
+  faqLabel: "合作前须知",
+  faqTitle: "常见问题。",
+  faqIntro: "在开始合作之前，你可能想了解这些问题。",
+  faqQ1: "你提供哪些服务？",
+  faqA1: "我提供网页设计与开发、电商网站、落地页、营销漏斗、CRM 系统整合、业务自动化、社交媒体轮播图设计、视频剪辑及技术 SEO 服务。",
+  faqQ2: "制作一个网站需要多少钱？",
+  faqA2: "网站费用取决于项目范围、页面数量、功能及系统整合需求。我会根据你的业务目标和预算提供定制报价。",
+  faqQ3: "网站开发需要多长时间？",
+  faqA3: "在所需文案和素材齐全的情况下，一般网站项目需要约3至4周。较复杂的项目可能需要更长时间。",
+  faqQ4: "你接受国际客户的项目吗？",
+  faqA4: "是的，我常驻马来西亚，并与全球客户进行远程合作。我可以使用英文、中文及马来文沟通。",
+  faqQ5: "你使用哪些网站及自动化平台？",
+  faqA5: "我使用 WordPress、WooCommerce、Shopify、Framer、Squarespace、GoHighLevel 和 ManyChat，也提供定制网站开发解决方案。具体平台将根据你的业务需求选择。",
+  faqQ6: "你可以帮助我的业务实现自动化吗？",
+  faqA6: "可以。我通过自动化及系统整合，帮助企业优化潜在客户收集、CRM 管理、客户跟进、预约及重复性工作流程。",
+  faqQ7: "你提供长期网站维护服务吗？",
+  faqA7: "是的，我提供可选的网站维护及长期技术支持服务，具体方案根据网站、系统需求及所需支持范围而定。",
+  faqQ8: "你提供 SEO 优化服务吗？",
+  faqA8: "是的，我提供站内 SEO、技术 SEO、Meta 信息优化、网站性能改善及内容结构优化，帮助提升搜索引擎及 AI 搜索中的可见度。"
+});
+
+Object.assign(copy.zh_tw, {
+  faqLabel: "合作前須知",
+  faqTitle: "常見問題。",
+  faqIntro: "在開始合作之前，你可能想了解這些問題。",
+  faqQ1: "你提供哪些服務？",
+  faqA1: "我提供網頁設計與開發、電商網站、落地頁、行銷漏斗、CRM 系統整合、業務自動化、社群媒體輪播圖設計、影片剪輯及技術 SEO 服務。",
+  faqQ2: "製作一個網站需要多少費用？",
+  faqA2: "網站費用取決於專案範圍、頁面數量、功能及系統整合需求。我會根據你的業務目標和預算提供客製化報價。",
+  faqQ3: "網站開發需要多長時間？",
+  faqA3: "在所需文案和素材齊全的情況下，一般網站專案需要約3至4週。較複雜的專案可能需要更長時間。",
+  faqQ4: "你接受國際客戶的專案嗎？",
+  faqA4: "是的，我常駐馬來西亞，並與全球客戶進行遠端合作。我可以使用英文、中文及馬來文溝通。",
+  faqQ5: "你使用哪些網站及自動化平台？",
+  faqA5: "我使用 WordPress、WooCommerce、Shopify、Framer、Squarespace、GoHighLevel 和 ManyChat，也提供客製化網站開發解決方案。具體平台將根據你的業務需求選擇。",
+  faqQ6: "你可以協助我的業務實現自動化嗎？",
+  faqA6: "可以。我透過自動化及系統整合，協助企業優化潛在客戶收集、CRM 管理、客戶跟進、預約及重複性工作流程。",
+  faqQ7: "你提供長期網站維護服務嗎？",
+  faqA7: "是的，我提供可選的網站維護及長期技術支援服務，具體方案根據網站、系統需求及所需支援範圍而定。",
+  faqQ8: "你提供 SEO 優化服務嗎？",
+  faqA8: "是的，我提供站內 SEO、技術 SEO、Meta 資訊優化、網站效能改善及內容結構優化，協助提升搜尋引擎及 AI 搜尋中的能見度。"
+});
 const hantMap={"过":"過","数":"數","咨":"諮","环":"環","经":"經","进":"進","标":"標","实":"實","潜":"潛","询":"詢","么":"麼","话":"話","别":"別","访":"訪","网":"網","续":"續","际":"際","务":"務","业":"業","采":"採","结":"結","创":"創","视":"視","并":"並","条":"條","马":"馬","觉":"覺","质":"質","衔":"銜","发":"發","节":"節","动":"動","针":"針","规":"規","验":"驗","设":"設","营":"營","页":"頁","户":"戶","体":"體","简":"簡","点":"點","频":"頻","识":"識","联":"聯","认":"認","对":"對","层":"層","击":"擊","开":"開","划":"劃","于":"於","从":"從","来":"來","后":"後","与":"與","确":"確","馈":"饋","径":"徑","骤":"驟","统":"統","为":"為","构":"構","细":"細","让":"讓","亚":"亞","计":"計","斗":"鬥","会":"會","复":"復"};
 const state={lang:['en','zh','zh_tw'].includes(localStorage.getItem('wister-lang'))?localStorage.getItem('wister-lang'):'en',site:null,projects:[],testimonials:[],filter:'website'};
 const value=(obj,key)=>obj?.[key+'_'+state.lang]||(state.lang==='zh_tw'?ccData(obj?.[key+'_zh']):'')||obj?.[key+'_en']||'';
