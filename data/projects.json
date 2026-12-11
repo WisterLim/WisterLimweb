@@ -175,4 +175,107 @@
   "role_zh": "客户评价视频剪辑及字幕设计",
   "role_zh_tw": "客戶評價影片剪輯及字幕設計"
 }
+
+,
+  {
+    "id": "foryou-fitness-carousel",
+    "featured": true,
+    "category": "carousel",
+    "title_en": "ForYou Fitness — Social Media Carousel",
+    "title_zh": "ForYou Fitness — 社交媒体轮播设计",
+    "title_zh_tw": "ForYou Fitness — 社群媒體輪播設計",
+    "type_en": "Fitness · Carousel Design",
+    "type_zh": "健身 · 轮播设计",
+    "type_zh_tw": "健身 · 輪播設計",
+    "cover": "/assets/images/foryou-fitness-01.webp",
+    "images": [
+      "/assets/images/foryou-fitness-01.webp",
+      "/assets/images/foryou-fitness-02.webp",
+      "/assets/images/foryou-fitness-03.webp",
+      "/assets/images/foryou-fitness-04.webp",
+      "/assets/images/foryou-fitness-05.webp",
+      "/assets/images/foryou-fitness-06.webp"
+    ],
+    "description_en": "A six-slide fitness carousel with cohesive branding, typography and visual storytelling.",
+    "description_zh": "结合统一品牌风格、字体排版与视觉叙事的六页健身轮播设计。",
+    "description_zh_tw": "結合統一品牌風格、字體排版與視覺敘事的六頁健身輪播設計。",
+    "role_en": "Carousel design and visual layout",
+    "role_zh": "轮播设计与视觉排版",
+    "role_zh_tw": "輪播設計與視覺排版"
+  },
+  {
+    "id": "charisma-carousel",
+    "featured": true,
+    "category": "carousel",
+    "title_en": "Charisma — Social Media Carousel",
+    "title_zh": "Charisma — 社交媒体轮播设计",
+    "title_zh_tw": "Charisma — 社群媒體輪播設計",
+    "type_en": "Social Media · Carousel Design",
+    "type_zh": "社交媒体 · 轮播设计",
+    "type_zh_tw": "社群媒體 · 輪播設計",
+    "cover": "/assets/images/charisma-01.webp",
+    "images": [
+      "/assets/images/charisma-01.webp",
+      "/assets/images/charisma-02.webp",
+      "/assets/images/charisma-03.webp",
+      "/assets/images/charisma-04.webp"
+    ],
+    "description_en": "A four-slide carousel combining structured content and consistent visual design.",
+    "description_zh": "结合清晰内容结构与统一视觉风格的四页轮播设计。",
+    "description_zh_tw": "結合清晰內容結構與統一視覺風格的四頁輪播設計。",
+    "role_en": "Carousel design and visual layout",
+    "role_zh": "轮播设计与视觉排版",
+    "role_zh_tw": "輪播設計與視覺排版"
+  },
+  {
+    "id": "sample-carousel",
+    "featured": true,
+    "category": "carousel",
+    "title_en": "Creative Social Media Carousel",
+    "title_zh": "创意社交媒体轮播设计",
+    "title_zh_tw": "創意社群媒體輪播設計",
+    "type_en": "Creative Design · Carousel",
+    "type_zh": "创意设计 · 轮播",
+    "type_zh_tw": "創意設計 · 輪播",
+    "cover": "/assets/images/sample-01.webp",
+    "images": [
+      "/assets/images/sample-01.webp",
+      "/assets/images/sample-02.webp",
+      "/assets/images/sample-03.webp",
+      "/assets/images/sample-04.webp",
+      "/assets/images/sample-05.webp"
+    ],
+    "description_en": "A five-slide creative carousel showcasing visual composition and content presentation.",
+    "description_zh": "展示视觉构图与内容呈现的五页创意轮播设计。",
+    "description_zh_tw": "展示視覺構圖與內容呈現的五頁創意輪播設計。",
+    "role_en": "Creative design and visual layout",
+    "role_zh": "创意设计与视觉排版",
+    "role_zh_tw": "創意設計與視覺排版"
+  },
+  {
+    "id": "stephanie-carousel",
+    "featured": true,
+    "category": "carousel",
+    "title_en": "Stephanie — Social Media Carousel",
+    "title_zh": "Stephanie — 社交媒体轮播设计",
+    "title_zh_tw": "Stephanie — 社群媒體輪播設計",
+    "type_en": "Social Media · Carousel Design",
+    "type_zh": "社交媒体 · 轮播设计",
+    "type_zh_tw": "社群媒體 · 輪播設計",
+    "cover": "/assets/images/stephanie-01.webp",
+    "images": [
+      "/assets/images/stephanie-01.webp",
+      "/assets/images/stephanie-02.webp",
+      "/assets/images/stephanie-03.webp",
+      "/assets/images/stephanie-04.webp",
+      "/assets/images/stephanie-05.webp"
+    ],
+    "description_en": "A five-slide social media carousel focused on visual consistency and clear content presentation.",
+    "description_zh": "注重视觉一致性与清晰内容呈现的五页社交媒体轮播设计。",
+    "description_zh_tw": "注重視覺一致性與清晰內容呈現的五頁社群媒體輪播設計。",
+    "role_en": "Carousel design and visual layout",
+    "role_zh": "轮播设计与视觉排版",
+    "role_zh_tw": "輪播設計與視覺排版"
+  }
 ]
+
