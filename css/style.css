@@ -614,3 +614,113 @@ html[lang="zh-TW"] .chinese-layout .hero-intro h1,html[lang="zh-TW"] .chinese-la
   }
 
 }
+
+/* FAQ Section - AEO */
+.faq-section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.faq-list {
+  width: 100%;
+  margin-top: 40px;
+}
+
+.faq-item {
+  border-top: 1px solid rgba(23, 24, 22, 0.2);
+}
+
+.faq-item:last-child {
+  border-bottom: 1px solid rgba(23, 24, 22, 0.2);
+}
+
+.faq-item summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;
+  font-size: clamp(17px, 2vw, 22px);
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #b8f572;
+  color: #171816;
+  font-size: 24px;
+  font-weight: 400;
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item summary:hover::after {
+  transform: scale(1.08);
+}
+
+.faq-item summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.faq-item p {
+  max-width: 850px;
+  margin: 0;
+  padding: 0 60px 24px 0;
+  font-size: 16px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* FAQ Mobile Responsive */
+@media (max-width: 760px) {
+  .faq-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .faq-list {
+    margin-top: 24px;
+  }
+
+  .faq-item summary {
+    padding: 18px 0;
+    font-size: 17px;
+    gap: 16px;
+  }
+
+  .faq-item summary::after {
+    width: 30px;
+    height: 30px;
+    font-size: 21px;
+  }
+
+  .faq-item p {
+    padding: 0 12px 20px 0;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item summary::after {
+    transition: none;
+  }
+}
