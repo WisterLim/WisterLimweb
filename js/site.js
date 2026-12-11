@@ -199,8 +199,55 @@ function renderDetail() {
     return;
   }
 
-  document.title = value(p, 'title') + ' — Wister Lim';
+/* Project Page SEO Metadata */
+const seoTitle = p.title_en + ' | Wister Lim';
+const seoDescription = String(p.description_en || '')
+  .replace(/\s+/g, ' ').trim().slice(0, 160);
 
+const canonicalUrl =
+  'https://wisterlimweb.pages.dev/project?id=' +
+  encodeURIComponent(p.id);
+
+document.title = value(p, 'title') + ' — Wister Lim';
+
+function setMeta(attribute, name, content) {
+  let meta = document.head.querySelector(
+    `meta[${attribute}="${name}"]`
+  );
+
+  if (!meta) {
+    meta = document.createElement('meta');
+    meta.setAttribute(attribute, name);
+    document.head.appendChild(meta);
+  }
+
+  meta.setAttribute('content', content);
+}
+
+setMeta('name', 'description', seoDescription);
+setMeta('name', 'robots', 'index, follow');
+setMeta('property', 'og:title', seoTitle);
+setMeta('property', 'og:description', seoDescription);
+setMeta('property', 'og:url', canonicalUrl);
+setMeta('property', 'og:type', 'website');
+setMeta('property', 'og:site_name', 'Wister Lim');
+
+if (p.cover) {
+  setMeta('property', 'og:image',
+    new URL(p.cover, location.origin).href);
+}
+
+let canonical = document.head.querySelector(
+  'link[rel="canonical"]'
+);
+
+if (!canonical) {
+  canonical = document.createElement('link');
+  canonical.rel = 'canonical';
+  document.head.appendChild(canonical);
+}
+
+canonical.href = canonicalUrl;
   text('#detail-title', value(p, 'title'));
   text('#detail-type', value(p, 'type'));
   text('#detail-description', value(p, 'description'));
