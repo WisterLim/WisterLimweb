@@ -151,7 +151,7 @@ function renderDetail() {
     ext.hidden = true;
   }
 }
-{const target=$('#project-detail');if(!target)return;const id=new URLSearchParams(location.search).get('id');const p=state.projects.find(a=>a.id===id);if(!p){text('#detail-title',state.lang==='en'?'Project not found':'找不到项目');return}document.title=value(p,'title')+' — Wister Lim';text('#detail-title',value(p,'title'));text('#detail-type',value(p,'type'));text('#detail-description',value(p,'description'));text('#detail-role',value(p,'role'));const media=$('#detail-media');if(media)media.innerHTML=`<img src="${esc(p.cover)}" alt="${esc(value(p,'title'))}">${p.video?`<video src="${esc(p.video)}" controls playsinline preload="metadata" style="margin-top:24px"></video>`:''}`;const ext=$('#detail-external');if(ext&&p.external_url){ext.href=p.external_url;ext.hidden=false}else if(ext)ext.hidden=true}
+
 // Touch devices cannot hover: rotate the hero photographs automatically on phones.
 function initMobileHeroAutoplay(){
  const frame=$('#hero-photo'),slides=$$('.hero-slide'),counter=$('#hero-counter');
