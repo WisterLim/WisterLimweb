@@ -369,6 +369,28 @@ if (carouselGrid) {
   });
 }
 
+/* Tally Form Submission Tracking */
+window.addEventListener('message', function (event) {
+  if (event.origin !== 'https://tally.so') return;
+
+  let data = event.data;
+
+  if (typeof data === 'string') {
+    try {
+      data = JSON.parse(data);
+    } catch {
+      return;
+    }
+  }
+
+  if (data?.event === 'Tally.FormSubmitted') {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'Tally.FormSubmitted'
+    });
+  }
+});
+
 init();
 })();
 
