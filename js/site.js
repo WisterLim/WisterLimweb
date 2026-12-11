@@ -259,8 +259,9 @@ function makeCarouselCard(p) {
             src="${esc(src)}"
             alt="${title} — ${i + 1}"
             data-position="${i}"
-            loading="eager"
-            decoding="async">
+            loading="${i === 0 ? 'eager' : 'lazy'}"
+fetchpriority="${i === 0 ? 'high' : 'low'}"
+decoding="async">
         `).join('')}
         <span class="carousel-counter">1/${images.length}</span>
         <button type="button" class="carousel-toggle"
