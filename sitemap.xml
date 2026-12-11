@@ -1,6 +1,46 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wisterlimweb.pages.dev/</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=bww-landing</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=bailey-seasonal</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=funnel-automation</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=manychat</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=vitalis%20website</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=cassis%20landing%20page%20</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=eleanor-ai-ugc</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=heather-social-reel</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=noelle-testimonial</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=foryou-fitness-carousel</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=charisma-carousel</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=sample-carousel</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=stephanie-carousel</loc>
   </url>
 </urlset>
