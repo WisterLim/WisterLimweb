@@ -474,3 +474,51 @@ html[lang="zh-TW"] .chinese-layout .hero-intro h1,html[lang="zh-TW"] .chinese-la
   }
 }
 
+
+/* Carousel Portfolio — Refined Layout */
+
+.carousel-card {
+  width: 85%;
+  margin-inline: auto !important;
+}
+
+.carousel-stage {
+  aspect-ratio: 4 / 5;
+  margin-bottom: 12px;
+}
+
+.carousel-stage .carousel-slide {
+  width: 86%;
+  transition: transform .4s ease, opacity .3s ease;
+}
+
+.carousel-slide[data-position="1"] {
+  transform: translate(10%, -50%) scale(.90);
+}
+
+.carousel-slide[data-position="2"] {
+  transform: translate(17%, -50%) scale(.80);
+}
+
+.carousel-slide[data-position="3"],
+.carousel-slide[data-position="4"],
+.carousel-slide[data-position="5"] {
+  opacity: 0 !important;
+  visibility: hidden;
+}
+
+.carousel-counter {
+  top: 8px;
+  right: 0;
+}
+
+.carousel-toggle {
+  bottom: 8px;
+  right: 0;
+}
+
+@media (max-width: 760px) {
+  .carousel-card {
+    width: 95%;
+  }
+}
