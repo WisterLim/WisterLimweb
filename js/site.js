@@ -464,7 +464,11 @@ window.addEventListener('message', function (event) {
     }
   }
 
-  if (data?.event === 'Tally.FormSubmitted') {
+ if (
+  data?.event === 'Tally.FormSubmitted' &&
+  window.analyticsConsent === true &&
+  window.analyticsLoaded === true
+) {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({
       event: 'Tally.FormSubmitted'
