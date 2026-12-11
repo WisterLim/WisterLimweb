@@ -475,7 +475,202 @@ window.addEventListener('message', function (event) {
     });
   }
 });
+/* Cookie Consent Management */
+function initCookieConsent() {
+  const banner = $('#cookie-banner');
 
+  if (!banner || typeof window.loadAnalytics !== 'function') return;
+
+  const storageKey = 'wister_cookie_consent_v1';
+  const preferences = $('#cookie-preferences');
+  const analytics = $('#cookie-analytics');
+  const manage = $('#cookie-manage');
+
+  let consent = null;
+
+  try {
+    consent = localStorage.getItem(storageKey);
+  } catch {}
+
+  window.analyticsConsent = consent === 'granted';
+
+  const translations = {
+    en: {
+      title: 'Your privacy matters.',
+      description: 'We use essential technologies to operate this website. With your permission, we also use analytics to understand website performance and improve your experience.',
+      privacy: 'Privacy Policy',
+      essential: 'Essential (Always active)',
+      analytics: 'Analytics',
+      accept: 'Accept All',
+      reject: 'Reject All',
+      manage: 'Manage Preferences',
+      save: 'Save Preferences',
+      settings: 'Cookie Settings'
+    },
+    zh: {
+      title: '我们重视你的隐私。',
+      description: '本网站使用必要技术维持正常运行。在获得你的授权后，我们也会使用分析工具了解网站表现并改善用户体验。',
+      privacy: '隐私政策',
+      essential: '必要功能（始终启用）',
+      analytics: '网站分析',
+      accept: '全部接受',
+      reject: '全部拒绝',
+      manage: '管理偏好设置',
+      save: '保存偏好设置',
+      settings: 'Cookie 设置'
+    },
+    zh_tw: {
+      title: '我們重視你的隱私。',
+      description: '本網站使用必要技術維持正常運作。在獲得你的授權後，我們也會使用分析工具了解網站表現並改善使用者體驗。',
+      privacy: '隱私權政策',
+      essential: '必要功能（始終啟用）',
+      analytics: '網站分析',
+      accept: '全部接受',
+      reject: '全部拒絕',
+      manage: '管理偏好設定',
+      save: '儲存偏好設定',
+      settings: 'Cookie 設定'
+    }
+  };
+
+  function syncCookieLanguage() {
+    const t = translations[state.lang] || translations.en;
+
+    text('#cookie-title', t.title);
+    text('#cookie-description', t.description);
+    text('#cookie-privacy-link', t.privacy);
+    text('#cookie-essential-label', t.essential);
+    text('#cookie-analytics-label', t.analytics);
+    text('#cookie-accept', t.accept);
+    text('#cookie-reject', t.reject);
+    text('#cookie-manage', t.manage);
+    text('#cookie-save', t.save);
+    text('#cookie-settings', t.settings);
+
+    $('#cookie-privacy-link').href =
+      '/privacy?lang=' + encodeURIComponent(state.lang);
+  }
+
+  function clearAnalyticsCookies() {
+    const domains = [
+      '',
+      location.hostname,
+      '.' + location.hostname
+    ];
+
+    document.cookie.split(';').forEach(cookie => {
+      const name = cookie.split('=')[0].trim();
+
+      if (/^(_ga($|_)|_gid$|_gat($|_))/.test(name)) {
+        domains.forEach(domain => {
+          document.cookie =
+            name + '=; Max-Age=0; path=/' +
+            (domain ? '; domain=' + domain : '');
+        });
+      }
+    });
+  }
+
+  function saveConsent(granted) {
+    const wasLoaded = window.analyticsLoaded === true;
+
+    consent = granted ? 'granted' : 'denied';
+    window.analyticsConsent = granted;
+
+    let persisted = false;
+
+    try {
+      localStorage.setItem(storageKey, consent);
+      persisted = true;
+    } catch {}
+
+    window['ga-disable-G-REPP2FTX75'] = !granted;
+
+    if (granted) {
+      if (wasLoaded) {
+        window.gtag('consent', 'update', {
+          analytics_storage: 'granted'
+        });
+      } else {
+        window.loadAnalytics();
+      }
+    } else {
+      window.gtag('consent', 'update', {
+        analytics_storage: 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+
+      clearAnalyticsCookies();
+    }
+
+    banner.hidden = true;
+    preferences.hidden = true;
+    manage.setAttribute('aria-expanded', 'false');
+
+    if (!granted && wasLoaded && persisted) {
+      location.reload();
+    }
+  }
+
+  $('#cookie-accept').addEventListener('click', () => {
+    saveConsent(true);
+  });
+
+  $('#cookie-reject').addEventListener('click', () => {
+    saveConsent(false);
+  });
+
+  $('#cookie-save').addEventListener('click', () => {
+    saveConsent(analytics.checked);
+  });
+
+  manage.addEventListener('click', () => {
+    preferences.hidden = !preferences.hidden;
+
+    manage.setAttribute(
+      'aria-expanded',
+      String(!preferences.hidden)
+    );
+
+    analytics.checked = window.analyticsConsent === true;
+  });
+
+  $('#cookie-settings')?.addEventListener('click', event => {
+    event.preventDefault();
+
+    banner.hidden = false;
+    preferences.hidden = false;
+    analytics.checked = window.analyticsConsent === true;
+
+    manage.setAttribute('aria-expanded', 'true');
+    manage.focus();
+  });
+
+  const languageObserver = new MutationObserver(
+    syncCookieLanguage
+  );
+
+  languageObserver.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['lang']
+  });
+
+  syncCookieLanguage();
+
+  if (consent === 'granted') {
+    window['ga-disable-G-REPP2FTX75'] = false;
+    window.loadAnalytics();
+  } else if (consent === 'denied') {
+    window['ga-disable-G-REPP2FTX75'] = true;
+    clearAnalyticsCookies();
+  } else {
+    banner.hidden = false;
+  }
+}
+
+initCookieConsent();
 init();
 })();
 
