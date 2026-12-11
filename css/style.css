@@ -763,3 +763,131 @@ html[lang="zh-TW"] .chinese-layout .hero-intro h1,html[lang="zh-TW"] .chinese-la
     justify-content: flex-start;
   }
 }
+/* Cookie Consent Banner */
+.cookie-banner {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  width: min(420px, calc(100% - 48px));
+  box-sizing: border-box;
+  max-height: calc(100dvh - 48px);
+  overflow-y: auto;
+  z-index: 9999;
+  padding: 26px;
+  background: #171816;
+  color: #EAE9E5;
+  border: 1px solid rgba(234,233,229,.18);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.2);
+}
+
+.cookie-banner[hidden],
+#cookie-preferences[hidden] {
+  display: none !important;
+}
+
+.cookie-banner h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #EAE9E5;
+}
+
+.cookie-banner p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+#cookie-privacy-link {
+  color: #B8F572;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.cookie-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cookie-banner button {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 44px;
+  transition: opacity .2s ease;
+}
+
+#cookie-accept,
+#cookie-reject,
+#cookie-save {
+  background: #B8F572;
+  color: #171816;
+  border: 1px solid #B8F572;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.cookie-banner button:hover {
+  opacity: .85;
+}
+
+.cookie-banner button:focus-visible,
+.cookie-banner a:focus-visible,
+.cookie-banner input:focus-visible {
+  outline: 2px solid #EAE9E5;
+  outline-offset: 4px;
+}
+
+#cookie-manage {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  background: transparent;
+  border: none;
+  color: #EAE9E5;
+  text-decoration: underline;
+}
+
+#cookie-preferences {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid rgba(234,233,229,.2);
+  border-radius: 8px;
+}
+
+#cookie-preferences label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+
+#cookie-preferences input {
+  accent-color: #B8F572;
+  width: 18px;
+  height: 18px;
+}
+
+#cookie-save {
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  .cookie-banner {
+    left: 12px;
+    bottom: 12px;
+    width: calc(100% - 24px);
+    max-height: calc(100dvh - 24px);
+    padding: 20px;
+  }
+
+  .cookie-banner h2 {
+    font-size: 21px;
+  }
+}
