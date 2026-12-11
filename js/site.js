@@ -98,7 +98,60 @@ function renderForm(){
  host.querySelector('.enquiry-close')?.addEventListener('click',()=>{enquiryOpen=false;renderForm()});
  host.querySelectorAll('[data-form-lang]').forEach(button=>button.addEventListener('click',()=>{state.lang=button.dataset.formLang;localStorage.setItem('wister-lang',state.lang);applyLanguage()}));
 }
-function renderDetail(){const target=$('#project-detail');if(!target)return;const id=new URLSearchParams(location.search).get('id');const p=state.projects.find(a=>a.id===id);if(!p){text('#detail-title',state.lang==='en'?'Project not found':'找不到项目');return}document.title=value(p,'title')+' — Wister Lim';text('#detail-title',value(p,'title'));text('#detail-type',value(p,'type'));text('#detail-description',value(p,'description'));text('#detail-role',value(p,'role'));const media=$('#detail-media');if(media)media.innerHTML=`<img src="${esc(p.cover)}" alt="${esc(value(p,'title'))}">${p.video?`<video src="${esc(p.video)}" controls playsinline preload="metadata" style="margin-top:24px"></video>`:''}`;const ext=$('#detail-external');if(ext&&p.external_url){ext.href=p.external_url;ext.hidden=false}else if(ext)ext.hidden=true}
+
+function renderDetail() {
+  const target = $('#project-detail');
+  if (!target) return;
+
+  const id = new URLSearchParams(location.search).get('id');
+  const p = state.projects.find(a => a.id === id);
+
+  if (!p) {
+    text('#detail-title', state.lang === 'en' ? 'Project not found' : '找不到项目');
+    return;
+  }
+
+  document.title = value(p, 'title') + ' — Wister Lim';
+
+  text('#detail-title', value(p, 'title'));
+  text('#detail-type', value(p, 'type'));
+  text('#detail-description', value(p, 'description'));
+  text('#detail-role', value(p, 'role'));
+
+  const media = $('#detail-media');
+
+  if (media) {
+    if (p.category === 'carousel' && p.images?.length) {
+      media.innerHTML = `
+        <div class="carousel-detail-grid">
+          ${p.images.map((src, i) => `
+            <figure class="carousel-detail-item">
+              <img src="${esc(src)}"
+                alt="${esc(value(p, 'title'))} — ${i + 1}"
+                loading="${i < 2 ? 'eager' : 'lazy'}"
+                decoding="async">
+              <figcaption>${i + 1} / ${p.images.length}</figcaption>
+            </figure>
+          `).join('')}
+        </div>`;
+    } else {
+      media.innerHTML = `
+        <img src="${esc(p.cover)}" alt="${esc(value(p, 'title'))}">
+        ${p.video ? `<video src="${esc(p.video)}" controls playsinline preload="metadata" style="margin-top:24px"></video>` : ''}
+      `;
+    }
+  }
+
+  const ext = $('#detail-external');
+
+  if (ext && p.external_url) {
+    ext.href = p.external_url;
+    ext.hidden = false;
+  } else if (ext) {
+    ext.hidden = true;
+  }
+}
+{const target=$('#project-detail');if(!target)return;const id=new URLSearchParams(location.search).get('id');const p=state.projects.find(a=>a.id===id);if(!p){text('#detail-title',state.lang==='en'?'Project not found':'找不到项目');return}document.title=value(p,'title')+' — Wister Lim';text('#detail-title',value(p,'title'));text('#detail-type',value(p,'type'));text('#detail-description',value(p,'description'));text('#detail-role',value(p,'role'));const media=$('#detail-media');if(media)media.innerHTML=`<img src="${esc(p.cover)}" alt="${esc(value(p,'title'))}">${p.video?`<video src="${esc(p.video)}" controls playsinline preload="metadata" style="margin-top:24px"></video>`:''}`;const ext=$('#detail-external');if(ext&&p.external_url){ext.href=p.external_url;ext.hidden=false}else if(ext)ext.hidden=true}
 // Touch devices cannot hover: rotate the hero photographs automatically on phones.
 function initMobileHeroAutoplay(){
  const frame=$('#hero-photo'),slides=$$('.hero-slide'),counter=$('#hero-counter');
