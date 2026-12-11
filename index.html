@@ -243,6 +243,56 @@ window.loadAnalytics = function () {
   <span>© <span id="year"></span> Wister Lim</span>
   <div class="footer-legal-links">
     <a href="/privacy" id="privacy-link" data-i18n="privacyPolicy">Privacy Policy</a>
+<a href="#cookie-banner" id="cookie-settings">Cookie Settings</a>
   </div>
-</div></div></footer>
+</div></div></footer> <!-- Cookie Consent Banner -->
+<section id="cookie-banner" class="cookie-banner"
+  aria-labelledby="cookie-title" hidden>
+
+  <h2 id="cookie-title">Your privacy matters.</h2>
+
+  <p id="cookie-description">
+    We use essential technologies to operate this website.
+    With your permission, we also use analytics to understand
+    website performance and improve your experience.
+  </p>
+
+  <a id="cookie-privacy-link" href="/privacy">
+    Privacy Policy
+  </a>
+
+  <div id="cookie-preferences" hidden>
+    <label>
+      <input type="checkbox" checked disabled>
+      <span id="cookie-essential-label">Essential (Always active)</span>
+    </label>
+
+    <label>
+      <input type="checkbox" id="cookie-analytics">
+      <span id="cookie-analytics-label">Analytics</span>
+    </label>
+
+    <button type="button" id="cookie-save">
+      Save Preferences
+    </button>
+  </div>
+
+  <div class="cookie-actions">
+    <button type="button" id="cookie-accept">
+      Accept All
+    </button>
+
+    <button type="button" id="cookie-reject">
+      Reject All
+    </button>
+  </div>
+
+  <button type="button" id="cookie-manage"
+    aria-expanded="false"
+    aria-controls="cookie-preferences">
+    Manage Preferences
+  </button>
+
+</section>
+<!-- End Cookie Consent Banner -->
 </body></html>
