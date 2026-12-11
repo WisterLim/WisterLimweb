@@ -188,5 +188,122 @@ if (portfolioGrid) {
   });
 }
 
+
+/* Carousel Portfolio */
+function makeCarouselCard(p) {
+  const title = esc(value(p, 'title'));
+  const type = esc(value(p, 'type'));
+  const images = p.images;
+  const href = '/project.html?id=' + encodeURIComponent(p.id);
+
+  return `
+    <article class="work-card reveal carousel-card"
+      data-category="carousel">
+      <div class="carousel-stage">
+        ${images.map((src, i) => `
+          <img
+            class="carousel-slide"
+            src="${esc(src)}"
+            alt="${title} — ${i + 1}"
+            data-position="${i}"
+            loading="eager"
+            decoding="async">
+        `).join('')}
+        <span class="carousel-counter">1/${images.length}</span>
+        <button type="button" class="carousel-toggle"
+          aria-label="Pause slideshow"
+          aria-pressed="false">Ⅱ</button>
+      </div>
+      <div class="work-caption">
+        <div>
+          <h3><a href="${href}">${title}</a></h3>
+          <p>${type}</p>
+        </div>
+        <a href="${href}" class="work-detail-link">
+          ${esc(copy[state.lang].viewProject)}
+        </a>
+      </div>
+    </article>`;
+}
+
+const carouselTimers = new Map();
+
+function bindCarouselPortfolios() {
+  carouselTimers.forEach((timer, stage) => {
+    if (!stage.isConnected) {
+      clearInterval(timer);
+      carouselTimers.delete(stage);
+    }
+  });
+
+  document.querySelectorAll('.carousel-stage').forEach(stage => {
+    if (stage.dataset.initialized) return;
+    stage.dataset.initialized = 'true';
+
+    const slides = Array.from(
+      stage.querySelectorAll('.carousel-slide')
+    );
+    const counter = stage.querySelector('.carousel-counter');
+    const toggle = stage.querySelector('.carousel-toggle');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+
+    let active = 0;
+    let paused = reduced.matches;
+
+    function update() {
+      slides.forEach((slide, index) => {
+        const position =
+          (index - active + slides.length) % slides.length;
+        slide.dataset.position = position;
+        slide.setAttribute('aria-hidden', String(position !== 0));
+      });
+
+      counter.textContent = `${active + 1}/${slides.length}`;
+      toggle.textContent = paused ? '▶' : 'Ⅱ';
+      toggle.setAttribute('aria-pressed', String(paused));
+      toggle.setAttribute(
+        'aria-label',
+        paused ? 'Play slideshow' : 'Pause slideshow'
+      );
+    }
+
+    toggle.addEventListener('click', () => {
+      paused = !paused;
+      update();
+    });
+
+    update();
+
+    const timer = setInterval(() => {
+      if (!stage.isConnected) {
+        clearInterval(timer);
+        carouselTimers.delete(stage);
+        return;
+      }
+
+      if (paused || document.hidden) return;
+
+      active = (active + 1) % slides.length;
+      update();
+    }, 1000);
+
+    carouselTimers.set(stage, timer);
+  });
+}
+
+const carouselGrid = document.querySelector('#work-grid');
+
+if (carouselGrid) {
+  const carouselObserver = new MutationObserver(
+    bindCarouselPortfolios
+  );
+
+  carouselObserver.observe(carouselGrid, {
+    childList: true,
+    subtree: true
+  });
+}
+
 init();
 })();
+
