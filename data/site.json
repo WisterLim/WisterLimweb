@@ -16,15 +16,19 @@
   "hero_title_en": "Design beyond the ordinary",
   "hero_title_zh": "不止于平凡的设计",
   "hero_title_zh_tw": "不止於平凡的設計",
-  "hero_description_en": "I shape websites, digital experiences and thoughtful automations for people building something meaningful.",
-  "hero_description_zh": "我为认真经营品牌的人，打造具有辨识度的网站、数字体验与实用的自动化系统。",
-  "hero_description_zh_tw": "我為認真經營品牌的人，打造具有辨識度的網站、數字體驗與實用的自動化系統。",
+  
+"hero_description_en": "I'm a Malaysia-based freelance web designer and developer, creating websites, landing pages, eCommerce experiences and smart business automations for clients worldwide.",
+"hero_description_zh": "我是来自马来西亚的自由职业网页设计与开发者，为全球客户提供网站设计、落地页、电商网站及智能业务自动化解决方案。",
+"hero_description_zh_tw": "我是來自馬來西亞的自由職業網頁設計與開發者，為全球客戶提供網站設計、落地頁、電商網站及智能業務自動化解決方案。",
+
   "about_title_en": "Creative by instinct. Intentional by design.",
   "about_title_zh": "以创意为起点，以目标为方向。",
   "about_title_zh_tw": "以創意為起點，以目標為方向。",
-  "about_body_en": "I’m Wister, a Malaysia-based web designer and developer. I combine visual design with practical thinking — from websites and landing pages to lead capture and follow-up workflows. My background in quality control and process analysis shapes how I work: I care about the details, the user journey, and what happens after someone clicks.",
-  "about_body_zh": "我是 Wister，来自马来西亚的网页设计与开发者。我结合视觉设计与实际业务需求，制作网站、落地页、潜在客户收集及后续跟进流程。过去在质量管理与流程分析方面的经验，让我特别重视细节、访客体验，以及客户点击之后会发生什么。",
-  "about_body_zh_tw": "我是 Wister，來自馬來西亞的網頁設計與開發者。我結合視覺設計與實際業務需求，製作網站、落地頁、潛在客戶收集及後續跟進流程。過去在質量管理與流程分析方面的經驗，讓我特別重視細節、訪客體驗，以及客戶點擊之後會發生什麼。",
+  
+"about_body_en": "I'm Wister Lim, a freelance web designer, developer and digital solutions specialist based in Malaysia, working with businesses worldwide. I specialize in responsive website development, eCommerce, conversion-focused landing pages, CRM integration, AI automation and technical SEO. My background in quality control and process analysis shapes my approach to design, user experience and business efficiency.",
+"about_body_zh": "我是 Wister Lim，来自马来西亚的自由职业网页设计师、开发者及数字解决方案服务者，为全球企业提供响应式网站开发、电商网站、高转化导向的落地页、CRM 系统整合、AI 自动化及技术 SEO 服务。过去在质量管理与流程分析方面的经验，让我更加注重设计细节、用户体验与业务效率。",
+"about_body_zh_tw": "我是 Wister Lim，來自馬來西亞的自由職業網頁設計師、開發者及數位解決方案服務者，為全球企業提供響應式網站開發、電商網站、高轉換導向的落地頁、CRM 系統整合、AI 自動化及技術 SEO 服務。過去在品質管理與流程分析方面的經驗，讓我更加注重設計細節、使用者體驗與業務效率。",
+
   "socials": {
     "Instagram": "https://www.instagram.com/wisterlim_designer/",
     "Facebook": "https://www.facebook.com/wister.lim/",
