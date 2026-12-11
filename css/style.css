@@ -522,3 +522,42 @@ html[lang="zh-TW"] .chinese-layout .hero-intro h1,html[lang="zh-TW"] .chinese-la
     width: 95%;
   }
 }
+
+/* Carousel Project Detail Gallery */
+
+.carousel-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.carousel-detail-item {
+  margin: 0;
+  min-width: 0;
+}
+
+.carousel-detail-item img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  border-radius: 8px;
+}
+
+.carousel-detail-item figcaption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 12px;
+  opacity: .65;
+}
+
+@media (max-width: 760px) {
+  .carousel-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
