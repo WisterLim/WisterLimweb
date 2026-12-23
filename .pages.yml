@@ -92,7 +92,7 @@ content:
             - { name: website, label: Website }
             - { name: automation, label: Automation }
             - { name: seo, label: SEO }
-            - { name: carousels, label: Carousels }
+            - { name: carousel, label: Carousels }
             - { name: video-editing, label: Video Editing }
       - { name: title_en, label: Project name (English), type: string }
       - { name: title_zh, label: Project name (Simplified Chinese), type: string }
@@ -101,6 +101,10 @@ content:
       - { name: type_zh, label: Project category text (Chinese), type: string }
       - { name: type_zh_tw, label: Project category text (Traditional Chinese), type: string }
       - { name: cover, label: Cover screenshot, type: image }
+      - name: images
+        label: Carousel images (optional, order matters)
+        type: image
+        list: true
       - name: video
         label: Hover preview MP4 (optional)
         type: file
@@ -111,8 +115,8 @@ content:
       - { name: description_zh, label: Description (Chinese), type: text }
       - { name: description_zh_tw, label: Description (Traditional Chinese), type: text }
       - { name: role_en, label: Your role (English), type: string }
-      - { name: role_zh, label: Your role (Chinese), type: string }
-      - { name: role_zh_tw, label: Your role (Traditional Chinese), type: string }
+      - { name: role_zh, label: Your role (Chinese), type: text }
+      - { name: role_zh_tw, label: Your role (Traditional Chinese), type: text }
   - name: testimonials
     label: Testimonials
     type: file
