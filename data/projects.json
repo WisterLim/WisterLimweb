@@ -310,5 +310,24 @@
     "role_en": "Short-form Video Editing, Podcast Repurposing, Animated Captions, B-Roll Integration & Visual Storytelling",
     "role_zh": "短视频剪辑、播客内容二次创作、动态字幕、辅助画面整合及视觉叙事",
     "role_zh_tw": "短影片剪輯、Podcast 內容二次創作、動態字幕、輔助畫面整合及視覺敘事"
+  },
+  {
+    "id": "lifestyle-vlog-edit",
+    "featured": true,
+    "category": "video-editing",
+    "title_en": "Lifestyle Vlog — Everyday in Motion",
+    "title_zh": "生活 Vlog — 日常影像记录",
+    "title_zh_tw": "生活 Vlog — 日常影像紀錄",
+    "type_en": "Lifestyle Vlog · Cinematic Video Editing",
+    "type_zh": "生活 Vlog · 电影感视频剪辑",
+    "type_zh_tw": "生活 Vlog · 電影感短影片剪輯",
+    "cover": "/assets/images/lifestyle-vlog-cover.webp",
+    "video": "/assets/videos/lifestyle-vlog-edit.mp4",
+    "description_en": "An independent lifestyle vlog editing showcase that transforms everyday moments into an engaging visual story through cinematic pacing, rhythmic cuts, music synchronisation and thoughtful visual sequencing. Designed for vertical short-form content across Instagram Reels, TikTok and YouTube Shorts.",
+    "description_zh": "以日常生活为主题的独立 Vlog 剪辑作品，通过电影感节奏、画面衔接、音乐卡点及视觉叙事，将生活片段转化为具有氛围感的短视频，适用于 Instagram Reels、TikTok 及 YouTube Shorts 等平台",
+    "description_zh_tw": "以日常生活為主題的獨立 Vlog 剪輯作品，透過電影感節奏、畫面銜接、音樂卡點及視覺敘事，將生活片段轉化為具有氛圍感的短影片，適用於 Instagram Reels、TikTok 及 YouTube Shorts 等平台",
+    "role_en": "Lifestyle Video Editing, Cinematic Pacing, Music Synchronisation, Visual Sequencing & Short-form Storytelling",
+    "role_zh": "生活视频剪辑、电影感节奏设计、音乐卡点、画面编排及短视频叙事",
+    "role_zh_tw": "生活短影片剪輯、電影感節奏設計、音樂卡點、畫面編排及短影片敘事"
   }
 ]
