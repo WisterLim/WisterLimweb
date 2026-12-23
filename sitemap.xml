@@ -44,4 +44,10 @@
   </url> <url>
   <loc>https://wisterlimweb.pages.dev/privacy</loc>
 </url>
+    <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=nute-website</loc>
+  </url>
+  <url>
+    <loc>https://wisterlimweb.pages.dev/project?id=mrbeast-podcast-edit</loc>
+  </url>
 </urlset>
