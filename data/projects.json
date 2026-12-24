@@ -329,5 +329,24 @@
     "role_en": "Lifestyle Video Editing, Cinematic Pacing, Music Synchronisation, Visual Sequencing & Short-form Storytelling",
     "role_zh": "生活视频剪辑、电影感节奏设计、音乐卡点、画面编排及短视频叙事",
     "role_zh_tw": "生活短影片剪輯、電影感節奏設計、音樂卡點、畫面編排及短影片敘事"
+  },
+  {
+    "id": "pizza-tutorial-edit",
+    "featured": true,
+    "category": "video-editing",
+    "title_en": "Pizza Tutorial — From Dough to Slice",
+    "title_zh": "披萨制作教学 — 美食视频剪辑",
+    "title_zh_tw": "披薩製作教學 — 美食短影片剪輯",
+    "type_en": "Food Tutorial · Video Editing",
+    "type_zh": "美食教学 · 视频剪辑",
+    "type_zh_tw": "美食教學 · 短影片剪輯",
+    "cover": "/assets/images/pizza-tutorial-cover.webp",
+    "video": "/assets/videos/pizza-tutorial-edit.mp4",
+    "description_en": "An independent food tutorial editing showcase featuring the pizza-making process, combining step-by-step visual storytelling, rhythmic cuts and engaging food presentation to create an accessible and visually appealing cooking tutorial.",
+    "description_zh": "以披萨制作为主题的独立视频剪辑作品，通过步骤式视觉叙事、节奏剪辑及美食画面呈现，将制作过程转化为清晰且具有吸引力的教学视频",
+    "description_zh_tw": "以披薩製作為主題的獨立短影片剪輯作品，透過步驟式視覺敘事、節奏剪輯及美食畫面呈現，將製作過程轉化為清晰且具有吸引力的教學影片",
+    "role_en": "Food Tutorial Editing, Visual Storytelling, Rhythmic Cuts & Video Sequencing",
+    "role_zh": "美食教学视频剪辑、视觉叙事、节奏剪辑及画面编排",
+    "role_zh_tw": "美食教學短影片剪輯、視覺敘事、節奏剪輯及畫面編排"
   }
 ]
