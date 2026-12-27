@@ -348,5 +348,25 @@
     "role_en": "Food Tutorial Editing, Visual Storytelling, Rhythmic Cuts & Video Sequencing",
     "role_zh": "美食教学视频剪辑、视觉叙事、节奏剪辑及画面编排",
     "role_zh_tw": "美食教學短影片剪輯、視覺敘事、節奏剪輯及畫面編排"
+  },
+  {
+    "id": "\taurum-fitness-website",
+    "featured": true,
+    "category": "website",
+    "title_en": "Aurum Fitness — Premium Fitness Studio Website",
+    "title_zh": "Aurum Fitness — 高端私人健身工作室官网",
+    "title_zh_tw": "Aurum Fitness — 高端私人健身工作室官網",
+    "type_en": "Fitness & Wellness · Website Design & Development",
+    "type_zh": "健身与健康 · 网站设计与开发",
+    "type_zh_tw": "健身與健康 · 網站設計與開發",
+    "cover": "/assets/images/aurum-fitness-cover.webp",
+    "video": "/assets/videos/aurum-fitness-preview.mp4",
+    "external_url": "https://aurumfitness.fit/",
+    "description_en": "A premium bilingual website designed and developed for Aurum Fitness, a private training studio in Solaris Mont Kiara, Malaysia. Featuring a refined black-and-gold visual identity, responsive layouts, training service showcases, membership plans, trial booking calls to action and WhatsApp integration. Designed to strengthen brand positioning and encourage customer enquiries.",
+    "description_zh": "为马来西亚 Solaris Mont Kiara 高端私人健身工作室 Aurum Fitness 设计及开发的双语官网，采用精致的黑金视觉风格，结合响应式布局、健身服务展示、会员配套、体验课程预约引导及 WhatsApp 咨询功能，强化品牌定位并提升潜在客户的咨询意愿",
+    "description_zh_tw": "為馬來西亞 Solaris Mont Kiara 高端私人健身工作室 Aurum Fitness 設計及開發的雙語官網，採用精緻的黑金視覺風格，結合響應式版面、健身服務展示、會員方案、體驗課程預約引導及 WhatsApp 諮詢功能，強化品牌定位並提升潛在客戶的諮詢意願",
+    "role_en": "Website Design & Development, UI/UX Design, Responsive Design, Bilingual Website, Conversion-focused Layout & WhatsApp Integration",
+    "role_zh": "网站设计与开发、UI/UX 设计、响应式设计、双语网站、转化导向布局及 WhatsApp 整合",
+    "role_zh_tw": "網站設計與開發、UI/UX 設計、響應式設計、雙語網站、轉換導向版面及 WhatsApp 整合"
   }
 ]
