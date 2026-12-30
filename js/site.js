@@ -116,7 +116,9 @@ function makeCard(p,i){
 }
 const movie=Boolean(p.video);
  return `<article class="work-card reveal" data-category="${esc(p.category)}"><div class="work-media" ${movie?'data-has-video="true"':''}>
- <a href="${href}" class="work-visual-link" aria-label="${title} — ${esc(copy[state.lang].viewProject)}"><img src="${esc(p.cover)}" loading="${p.category === 'video-editing' ? 'eager' : 'lazy'}" alt="${title} screenshot">${movie?`<video preload="none" muted loop playsinline webkit-playsinline aria-hidden="true" poster="${esc(p.cover)}" src="${esc(p.video)}"></video>`:''}<div class="work-overlay"></div><span class="work-arrow" aria-hidden="true">↗</span></a>
+ <a href="${href}" class="work-visual-link" aria-label="${title} — ${esc(copy[state.lang].viewProject)}"><img src="${esc(p.cover)}" loading="${
+['video-editing', 'motion-graphics'].includes(p.category) ? 'eager' : 'lazy'
+}" alt="${title} screenshot">${movie?`<video preload="none" muted loop playsinline webkit-playsinline aria-hidden="true" poster="${esc(p.cover)}" src="${esc(p.video)}"></video>`:''}<div class="work-overlay"></div><span class="work-arrow" aria-hidden="true">↗</span></a>
  ${movie?`<span class="preview-badge desktop-badge">${esc(copy[state.lang].hoverPreview)}</span><button type="button" class="mobile-preview-button" aria-label="${esc(copy[state.lang].tapPreview)}: ${title}" aria-pressed="false"><span class="preview-button-label">${esc(copy[state.lang].tapPreview)}</span><span aria-hidden="true" class="preview-button-symbol">▶</span></button>`:`<span class="preview-badge desktop-badge">${esc(copy[state.lang].viewProject)}</span>`}</div>
  <div class="work-caption"><div><h3><a href="${href}">${title}</a></h3><p>${type}</p></div><a href="${href}" class="work-detail-link">${esc(copy[state.lang].viewProject)}</a></div></article>`
 }
@@ -336,7 +338,9 @@ document.addEventListener('click', async (e) => {
 
 const soundObserver = new MutationObserver(() => {
   document.querySelectorAll(
-    '.work-card[data-category="video-editing"] .work-media'
+    
+'.work-card[data-category="video-editing"] .work-media, .work-card[data-category="motion-graphics"] .work-media'
+
   ).forEach(frame => {
     if (frame.querySelector('.portfolio-sound')) return;
 
