@@ -94,6 +94,7 @@ content:
             - { name: seo, label: SEO }
             - { name: carousel, label: Carousels }
             - { name: video-editing, label: Video Editing }
+                        - { name: motion-graphics, label: Motion Graphics }
       - { name: title_en, label: Project name (English), type: string }
       - { name: title_zh, label: Project name (Simplified Chinese), type: string }
       - { name: title_zh_tw, label: Project name (Traditional Chinese), type: string }
