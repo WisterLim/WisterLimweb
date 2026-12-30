@@ -408,22 +408,22 @@
     "role_zh_tw": "產品動態設計、視覺創意、字體設計、動畫製作及影片剪輯"
   },
   {
-    "id": "zest-club-motion-graphics",
+    "id": "kilau-motion-graphics",
     "featured": true,
     "category": "motion-graphics",
-    "title_en": "Zest Club — Made to Move",
-    "title_zh": "Zest Club — 品牌动态视觉设计",
-    "title_zh_tw": "Zest Club — 品牌動態視覺設計",
-    "type_en": "Brand Motion Graphics · Creative Advertising",
-    "type_zh": "品牌动态设计 · 创意广告",
-    "type_zh_tw": "品牌動態設計 · 創意廣告",
-    "cover": "/assets/images/zest-club-motion-graphics-cover.webp",
-    "video": "/assets/videos/zest-club-motion-graphics.mp4",
-    "description_en": "An independent brand motion graphics showcase combining energetic typography, bold visual composition, rhythmic animation and dynamic transitions to create an engaging brand advertising experience.",
-    "description_zh": "独立品牌动态视觉设计作品，结合活力字体、大胆视觉构图、节奏感动画及动态转场，呈现具有品牌辨识度的创意广告体验",
-    "description_zh_tw": "獨立品牌動態視覺設計作品，結合活力字體、大膽視覺構圖、節奏感動畫及動態轉場，呈現具有品牌辨識度的創意廣告體驗",
-    "role_en": "Brand Motion Graphics, Creative Direction, Visual Design, Typography & Animation",
-    "role_zh": "品牌动态设计、创意策划、视觉设计、字体设计及动画制作",
-    "role_zh_tw": "品牌動態設計、創意策劃、視覺設計、字體設計及動畫製作"
+    "title_en": "KILAU — Small Fruit. Big Spark.",
+    "title_zh": "KILAU — 气泡饮料商业动态广告",
+    "title_zh_tw": "KILAU — 氣泡飲料商業動態廣告",
+    "type_en": "Product Motion Graphics · Commercial Advertising",
+    "type_zh": "产品动态设计 · 商业广告",
+    "type_zh_tw": "產品動態設計 · 商業廣告",
+    "cover": "/assets/images/kilau-motion-graphics-cover.webp",
+    "video": "/assets/videos/kilau-motion-graphics.mp4",
+    "description_en": "An independent 15-second commercial motion graphics showcase for KILAU Calamansi Sparkling Citrus. Combining vibrant citrus-inspired colours, dynamic product reveals, bold typography and rhythmic transitions to highlight product identity and create an engaging beverage advertising experience.",
+    "description_zh": "以 KILAU 青柠气泡饮料为主题的15秒独立商业动态广告作品，结合鲜明的柑橘色彩、动态产品展示、大胆字体设计及节奏感转场，突出产品特色与品牌辨识度，呈现充满活力的商业广告视觉体验",
+    "description_zh_tw": "以 KILAU 青檸氣泡飲料為主題的15秒獨立商業動態廣告作品，結合鮮明的柑橘色彩、動態產品展示、大膽字體設計及節奏感轉場，突顯產品特色與品牌辨識度，呈現充滿活力的商業廣告視覺體驗",
+    "role_en": "Commercial Motion Graphics, Creative Direction, Product Animation, Kinetic Typography, Visual Composition & Video Editing",
+    "role_zh": "商业动态图形设计、创意策划、产品动画、动态字体、视觉构图及视频剪辑",
+    "role_zh_tw": "商業動態圖形設計、創意策劃、產品動畫、動態字體、視覺構圖及影片剪輯"
   }
 ]
