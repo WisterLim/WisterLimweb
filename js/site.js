@@ -115,7 +115,9 @@ function makeCard(p,i){
   return makeCarouselCard(p);
 }
 const movie=Boolean(p.video);
- return `<article class="work-card reveal" data-category="${esc(p.category)}"><div class="work-media" ${movie?'data-has-video="true"':''}>
+ return `
+<article class="work-card reveal" data-category="${esc(p.category)}" data-project-id="${esc(p.id)}">
+<div class="work-media" ${movie?'data-has-video="true"':''}>
  <a href="${href}" class="work-visual-link" aria-label="${title} — ${esc(copy[state.lang].viewProject)}"><img src="${esc(p.cover)}" loading="${
 ['video-editing', 'motion-graphics'].includes(p.category) ? 'eager' : 'lazy'
 }" alt="${title} screenshot">${movie?`<video preload="none" muted loop playsinline webkit-playsinline aria-hidden="true" poster="${esc(p.cover)}" src="${esc(p.video)}"></video>`:''}<div class="work-overlay"></div><span class="work-arrow" aria-hidden="true">↗</span></a>
