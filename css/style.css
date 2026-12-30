@@ -891,3 +891,10 @@ html[lang="zh-TW"] .chinese-layout .hero-intro h1,html[lang="zh-TW"] .chinese-la
     font-size: 21px;
   }
 }
+
+/* AUREL Motion Graphics - Original Video Ratio */
+.work-card[data-category="motion-graphics"][data-project-id="aurel-motion-graphics"] .work-media video {
+  object-fit: contain;
+  object-position: center;
+  background-color: #000;
+}
